@@ -1,4 +1,7 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Trackly - Application Tracking Dashboard 📊
+
+A full-stack application tracking dashboard for internships and jobs, 
+with future analytics support. Built with React, API, and database.
 
 ## Getting Started
 

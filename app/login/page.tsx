@@ -1,0 +1,21 @@
+import { redirect } from "next/navigation";
+
+import { LoginForm } from "@/components";
+import { createClient } from "@/lib/supabase/server";
+
+export default async function LoginPage() {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (user) {
+    redirect("/dashboard");
+  }
+
+  return (
+    <main className="d-flex justify-content-center p-4">
+      <LoginForm />
+    </main>
+  )
+}
